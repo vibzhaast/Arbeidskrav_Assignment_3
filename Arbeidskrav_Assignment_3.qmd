@@ -613,11 +613,19 @@ left_join(ut, inn, by = "kom") |>
   filter(ut > inn)
 ```
 
-**spørsmpl:** Hvor mange bodde i Sola (1124) kommune og jobbet i Kvitsøy (1144) kommune i 2020? *Svar:* 18 personer bodde i Sola og jobbet i Kvitsøy i 2020 (rad 1124, kolonne 1144).
+**spørsmpl:** Hvor mange bodde i Sola (1124) kommune og jobbet i Kvitsøy (1144) kommune i 2020?
+*Svar:* 18 personer bodde i Sola og jobbet i Kvitsøy i 2020 (rad 1124, kolonne 1144).
 
-Hvor mange som bor utenfor bo- og arbeidsmarkedssone 49 arbeidet i Sandnes (1108) i 2020? *Svar:* 4 050 personer som bodde utenfor region 49, jobbet i Sandnes i 2020 (rad 9999, kolonne 1108).
+Hvor mange som bor utenfor bo- og arbeidsmarkedssone 49 arbeidet i Sandnes (1108) i 2020?
+*Svar:* 4 050 personer som bodde utenfor region 49, jobbet i Sandnes i 2020 (rad 9999, kolonne 1108).
 
-Hvilke kommuner i bo- og arbeidsmarkedregion 49 hadde i 2020 flere arbeidstakere som pendlet ut av regionen enn det var arbeidstakere utenfor regionen som pendlet inn til kommunen? *Svar:* I 2020 var det seks kommuner i region 49 der flere pendlet ut av regionen enn det kom pendlere inn fra utenfor regionen: Kå, Klepp, Time, Gjesdal, Randaberg og Strand. Strand hadde den største nettoutpendlingen. Der pendlet 564 ut av regionen, mens bare 191 pendlet inn fra utenfor. Hå hadde den minste forkjellen, med 596 ut og 522 inn. De fire andre kommunene i regionen, Stavanger, Sandnes, Sola og Kvitsøy, hadde flere innpendlere fra utenfor regionen enn utpendlere. For Stavanger, Sandnes og Sola henger det trolog sammen med at de er regionens største arbeidsmarkeder, med mange arbeidsplasser som trekker til seg arbeidstakere fra et stort omland.
+Hvilke kommuner i bo- og arbeidsmarkedregion 49 hadde i 2020 flere arbeidstakere som pendlet ut av regionen enn det var arbeidstakere utenfor regionen som pendlet inn til kommunen?
+*Svar:* I 2020 var det seks kommuner i region 49 der flere pendlet ut av regionen enn det kom pendlere inn fra utenfor regionen: Kå, Klepp, Time, Gjesdal, Randaberg og Strand.
+Strand hadde den største nettoutpendlingen.
+Der pendlet 564 ut av regionen, mens bare 191 pendlet inn fra utenfor.
+Hå hadde den minste forkjellen, med 596 ut og 522 inn.
+De fire andre kommunene i regionen, Stavanger, Sandnes, Sola og Kvitsøy, hadde flere innpendlere fra utenfor regionen enn utpendlere.
+For Stavanger, Sandnes og Sola henger det trolog sammen med at de er regionens største arbeidsmarkeder, med mange arbeidsplasser som trekker til seg arbeidstakere fra et stort omland.
 
 ## Definerer funksjoner for plot og tabell
 
@@ -668,7 +676,9 @@ apd_0225_l |>
 
 **Hva er den generelle trenden? Går utviklingen mot at man bor nært der man jobber?**
 
-*Svar:* Den generelle trenden er ensvak nedgang i andelen som bpr og jobber i samme kommune. For eksempel falt andelen i Stavanger fra 73,1% i 2002 til 67,4% i 2025. utviklingen går altså ikke mot at folk bor nærmere jobben, men mot at flere pendler mellom kommunene. Disriktskommuner som Sauda og Suldal har fortsatt høy interpendling, mens omlandskommuner som Randaberg og Klepp har lav, fordi mange av innbyggerne pendler til Stavanger og Sandes.
+*Svar:* Den generelle trenden er ensvak nedgang i andelen som bpr og jobber i samme kommune.
+For eksempel falt andelen i Stavanger fra 73,1% i 2002 til 67,4% i 2025. utviklingen går altså ikke mot at folk bor nærmere jobben, men mot at flere pendler mellom kommunene.
+Disriktskommuner som Sauda og Suldal har fortsatt høy interpendling, mens omlandskommuner som Randaberg og Klepp har lav, fordi mange av innbyggerne pendler til Stavanger og Sandes.
 
 ```{r}
 #| label: tbl-intern2025
@@ -696,7 +706,10 @@ apd_0225_l |>
 
 **Ser ideen fra «Det grønne skiftet» om å jobbe nær hjemmet ut til å ha fått gjennomslag?**
 
-*Svar:* Nei, ideen ser ikke ut til å ha fått gjennomslag. I alle de fem kommunene er andelen som bor og jobber i samme kommune lavere i 2025 enn i 2002. Hjelmeland falt fra omtrent 80% til 69%, Stavanger fra 73% til 67% og Hå fra 63% til 55%. Strand økte frem til 2010, men har falt siden, og Kvitsøy svinger mye, men ligger også lavere enn i starten. Flere pendler altså ut fra hjemkommunen sin nå enn tidligere.
+*Svar:* Nei, ideen ser ikke ut til å ha fått gjennomslag.
+I alle de fem kommunene er andelen som bor og jobber i samme kommune lavere i 2025 enn i 2002. Hjelmeland falt fra omtrent 80% til 69%, Stavanger fra 73% til 67% og Hå fra 63% til 55%.
+Strand økte frem til 2010, men har falt siden, og Kvitsøy svinger mye, men ligger også lavere enn i starten.
+Flere pendler altså ut fra hjemkommunen sin nå enn tidligere.
 
 ## Hvor jobber folk bosatt i Stavanger kommune?
 
@@ -715,7 +728,9 @@ tab_pendlere(apd_0225_l, "k1103", y = 2025, n = 5) |>
 
 **Hvordan har andelen arbeidstakere som både bor og jobber i hhv. Stavanger og Sandnes (dvs. bor og jobber i samme by) utviklet seg over tid?**
 
-*Svar:* Andelen har gått jevnt ned i begge byene fra 2002 til 2025. Stavanger har hele tiden hatt klart høyere internpendling enn Sandnes. Figuren for Stavanger viser at stadig flere av innbyggerne pendler til nabokommunene, særlig Sola, der andelen økte fra rundt 7% til 11%, og til Sandnes, der den økte fra 8% til 11%. Andelen som jonner i resten av landet (RAL), har derimot gått litt ned.
+*Svar:* Andelen har gått jevnt ned i begge byene fra 2002 til 2025. Stavanger har hele tiden hatt klart høyere internpendling enn Sandnes.
+Figuren for Stavanger viser at stadig flere av innbyggerne pendler til nabokommunene, særlig Sola, der andelen økte fra rundt 7% til 11%, og til Sandnes, der den økte fra 8% til 11%.
+Andelen som jonner i resten av landet (RAL), har derimot gått litt ned.
 
 ### Internpendling i Stavanger og Sandnes
 
@@ -742,7 +757,10 @@ apd_0225_l |>
 
 **Hvordan har andelen utviklet seg? Hva er andelene i 2002 og 2025, og hvor stor er endringen?**
 
-*Svar:* Andelen som både bor og jobber i samme kommune, har gått ned i både Stavanger og Sandnes. I Stavanger falt den fra 73,1% i 2002 til 67,4% i 2025, en nedgang på 5,7%. I Sandnes falt den fra 48,9% til 44,3%, en nedgang på 4,6%. Stavanger har altså klart høyere internpendling enn Sandnes, men nedgangen har vært omtrent like stor i begge byene.
+*Svar:* Andelen som både bor og jobber i samme kommune, har gått ned i både Stavanger og Sandnes.
+I Stavanger falt den fra 73,1% i 2002 til 67,4% i 2025, en nedgang på 5,7%.
+I Sandnes falt den fra 48,9% til 44,3%, en nedgang på 4,6%.
+Stavanger har altså klart høyere internpendling enn Sandnes, men nedgangen har vært omtrent like stor i begge byene.
 
 ## Hvor jobber folk bosatt i Sandnes kommune?
 
@@ -771,7 +789,8 @@ tab_pendlere(apd_0225_l, "k1108", y = 2025, n = 5) |> colformat_double(digits = 
 
 **Hvordan vil du beskrive utviklingen for Sandnes, og hva kan forklare forskjellen mellom Stavanger og Sandnes?**
 
-*Svar:* Andelen som bor og jobber i Sandnes, har falt fra 48,9% i 2002 til 44,3% i 2025. Stavanger er fortsatt det viktigste stedet å pendle til (28,2%), men pendlingen til Sola har økt fra 6,8% til 11,2%. Forskjellen fra Stavanger skyldes trolig at Stavanger har flest arbeidsplasser i regionen, mens Sandnes i større grad er en bokommune der mange pendler til Stavanger, Sola og Forus.
+*Svar:* Andelen som bor og jobber i Sandnes, har falt fra 48,9% i 2002 til 44,3% i 2025. Stavanger er fortsatt det viktigste stedet å pendle til (28,2%), men pendlingen til Sola har økt fra 6,8% til 11,2%.
+Forskjellen fra Stavanger skyldes trolig at Stavanger har flest arbeidsplasser i regionen, mens Sandnes i større grad er en bokommune der mange pendler til Stavanger, Sola og Forus.
 
 ## Hvor jobber folk bosatt i Sola kommune?
 
@@ -801,7 +820,8 @@ tab_pendlere(apd_0225_l, "k1120", y = 2025, n = 5) |> colformat_double(digits = 
 
 **Hvordan vil dere karakterisere utviklingen i Klepp kommune?**
 
-*Svar:* Andelen som bor og jobber i Klepp, har falt fra omtrent 40%i 2002 til 33,5% i 2025. Det er den laveste andelen i regionen. Mange pendler til Sandnes, Stavanger, Time og Sola, så Klepp har i økende grad blitt en bokommune.
+*Svar:* Andelen som bor og jobber i Klepp, har falt fra omtrent 40%i 2002 til 33,5% i 2025. Det er den laveste andelen i regionen.
+Mange pendler til Sandnes, Stavanger, Time og Sola, så Klepp har i økende grad blitt en bokommune.
 
 ## Hvor jobber folk bosatt i Haugesund kommune?
 
@@ -832,7 +852,7 @@ tab_pendlere(apd_0225_l, "k1149", y = 2025, n = 6) |> colformat_double(digits = 
 ## Pendlematriser
 
 ```{r}
-#| label: pendlematrise-funksjon
+#| label: pendlematrise-funksjonB
 pendle_matrise <- function(y) {
   pendle_data_02_25 |>
     filter(aar == as.character(y)) |>
@@ -910,4 +930,5 @@ pendle_matrise(2025)
 
 https://claude.ai/share/f33f79be-bdca-4d6f-8761-4b57cbec85dd
 
-https://l.messenger.com/l.php?u=https%3A%2F%2Fclaude.ai%2Fshare%2F0e877e51-dd1d-4d5a-87a8-06ec8fa14757&h=AUD8LcBu0donfk52XvUVfYL33a4_AHIhEWY-sVtyxmmTk5Y3hTunuom-YM7keffIGA2IZYJ-LmtlvnEQLX14mvW39AIZf1M8cW8NuszRdJ6wwIhpjMiB2Bch4MzPyBt4D37p-Q 
+https://l.messenger.com/l.php?u
+=https%3A%2F%2Fclaude.ai%2Fshare%2F0e877e51-dd1d-4d5a-87a8-06ec8fa14757&h=AUD8LcBu0donfk52XvUVfYL33a4_AHIhEWY-sVtyxmmTk5Y3hTunuom-YM7keffIGA2IZYJ-LmtlvnEQLX14mvW39AIZf1M8cW8NuszRdJ6wwIhpjMiB2Bch4MzPyBt4D37p-Q

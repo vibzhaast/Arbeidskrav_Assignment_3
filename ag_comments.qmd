@@ -1,0 +1,8 @@
+---
+title: "ag_comments"
+format: html
+editor: visual
+---
+
+- Så vidt jeg kan se har vi kommet frem til samme svar på alt. Det synes jeg er godt gjort selv om dere har Claude med på laget ;-)
+- Håper dere har fått med dere de generelle teknikkene her. Hente data vha. en api, renske dataene og så benytte `pivot_longer()` og `pivot_wider()` for å få dataene i et tidy format. Når dataene endelig er **tidy** er det meste grei skuring.
